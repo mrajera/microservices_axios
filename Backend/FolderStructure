@@ -1,0 +1,27 @@
+Backend
+├── Shared
+│   ├── database
+│   │   └── sequelize.js
+│   └── models
+│       ├── User.js
+│       ├── Task.js
+│       └── Notification.js
+│
+├── Auth-Microservice
+├── Task-Microservice
+└── Activity-Log-Microservice
+
+
+
+Backend
+├── Shared
+│   ├── database
+│   │   └── sequelize.js
+│   └── models
+│       ├── User.js
+│       ├── Task.js
+│       └── Notification.js
+│
+├── Auth-Microservice
+├── Task-Microservice
+└── Activity-Log-Microservice
